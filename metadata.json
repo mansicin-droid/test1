@@ -1,0 +1,6 @@
+{
+  "name": "VeloGo Taxi MVP",
+  "description": "Gerçek zamanlı taksi çağırma uygulaması MVP teknik mimarisi, canlı yolcu/sürücü simülatörü ve tam kaynak kod gezgini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
